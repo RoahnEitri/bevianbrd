@@ -1,0 +1,20 @@
+[package]
+name = "bevianbrd"
+version = "0.1.0"
+edition = "2024"
+
+
+[profile.dev]
+opt-level = 1
+debug = "line-tables-only"
+
+
+[profile.dev.package."*"]
+opt-level = 3
+
+
+[dependencies]
+bevy = { version = "0.20.1", features = [ "2d" ] }
+rand = "0.10.2"
+serde = { version = "1.0.229", features = [ "derive" ] }
+toml = "1.2.0"
